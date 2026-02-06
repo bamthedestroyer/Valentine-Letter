@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valentine Letter</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Aldrich&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    
+    <audio id="bg-music" loop>
+        <source src="music-howl's castle.mp3    " type="audio/mpeg">
+    </audio>
+
+    <div class="music-control" onclick="toggleMusic()">
+        <span id="music-icon">🔇</span>
+    </div>
+
+    <div id="envelope-container">
+      <img src="envelope.png" alt="Envelope" id="envelope" />
+      <p>♡ Letter for You ♡</p>
+    </div>
+
+    <div id="letter-container">
+      <div class="letter-window">
+        <h1 id="letter-title">Will you be my Valentine?</h1>
+        <img src="cat_heart.gif" class="cat" id="letter-cat" />
+
+        <div class="buttons" id="letter-buttons">
+          <img src="yes.png" class="btn yes-btn" alt="Yes" />
+          <div class="no-wrapper">
+            <img src="no.png" class="btn no-btn" alt="No" />
+          </div>
+        </div>
+
+        <div id="final-text" class="final-text" style="display: none">
+          <p style="font-size: 20px; margin: 0 0 10px 0;">YAAYAYAY Read this...</p>
+          <button id="read-letter-btn">Read my Letter 💌</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="message-container">
+        <div class="letter-window">
+            <button class="back-arrow" id="back-to-letter">←</button>
+
+            <h1 style="font-size: 24px;">Dear Metha,</h1>
+            
+            <p class="message-text">
+                Hi my baby! I wanted to make this website to show you how much you mean to me.
+                Even though I'm broke right now and can't buy you the world yet, I can still code you a little piece of it.
+                <br><br>
+                You make me so happy every single day, you're amazing and I'm so very very proud of you always! I wish us more to come.
+            </p>
+
+            <button id="open-gifts-btn">Open Gifts ♡ </button>
+        </div>
+    </div>
+
+    <div id="gift-container">
+        <div class="letter-window" id="gift-window">
+            <button class="back-arrow" id="back-to-message">←</button>
+
+            <h1 style="font-size: 24px; margin-bottom: 0;">Pick a treat!</h1>
+            <p style="font-size: 14px; margin-top: 5px; color: #ffffff;">(My wallet is empty, but my heart is full!♡)</p>
+
+            <div class="mystery-container" id="mystery-gift-btn">
+                <img src="mystery-cover.png" alt="Mystery Gift">
+                <span>Tap to open!</span>
+            </div>
+            
+            <button id="memories-btn">See My Valentine! 📸</button>
+        </div>
+    </div>
+
+    <div id="gift-reveal-container">
+        <div class="letter-window">
+            <h1 id="reveal-title">Here is your gift!</h1>
+            <img id="reveal-img" src="" alt="Gift" style="width: 150px; margin: 10px 0;">
+            <p id="reveal-text" class="final-text">Message goes here...</p>
+            <button id="back-btn">Pick Another</button>
+        </div>
+    </div>
+
+    <div id="album-container">
+        <div class="letter-window">
+            <button class="back-arrow" id="back-to-gifts">←</button>
+
+            <h1> ♡ The Prettiest Girl Podium ♡</h1>
+            
+            <div class="gallery-wrapper">
+                <button class="scroll-btn" onclick="scrollGallery('left')">❮</button>
+                
+                <div class="photo-gallery">
+                    <img src="photo1.png" alt="Photo 1">
+                    <img src="photo2.png" alt="Photo 2">
+                    <img src="photo3.png" alt="Photo 3">
+                    <img src="photo4.png" alt="Photo 4">
+                    <img src="photo5.png" alt="Photo 5">
+                </div>
+
+                <button class="scroll-btn" onclick="scrollGallery('right')">❯</button>
+            </div>
+            
+            <p style="font-size: 16px; margin-top: 10px;">(Legit too many to pick from I love all of your photos)</p>
+
+            <button id="music-btn">One Last Surprise</button>
+        </div>
+    </div>
+
+   <div id="qr-container">
+        <div class="letter-window">
+            <button class="back-arrow" id="back-to-album">←</button>
+
+            <h1>Our Songs 🎶</h1>
+            <img src="song-qr.png" alt="Song QR Code" style="width: 200px; border-radius: 10px; border: 4px solid #ffffff;">
+            <p style="font-size: 18px; margin-top: 15px;">Scan this to listen!</p>
+            <p style="font-size: 14px; color: #000000;">(Songs we sing together even tho you tell me to stfu all the time)</p>
+
+            <button id="restart-btn" style="margin-top: 20px; background-color: #ff9999;">Start Over ↻</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
